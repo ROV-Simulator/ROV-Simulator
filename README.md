@@ -1,6 +1,9 @@
 # ROV-Simulator
 ROV Simulator is a modular simulator fully implemented in MATLAB™ and Simulink™
 
+## Sensor models
+The [Sensors](Sensors) folder adds Simulink models of a Doppler velocity log (DVL), an ultra-short baseline (USBL) positioning system, a depth sensor and an IMU with AHRS for localization development. They run on the true motion of `ROV_Simulation.slx` without changing the simulator. See [Sensors/README.md](Sensors/README.md) for installation and usage.
+
 
 ## Journal Paper
 [An Open-Source Benchmark Simulator: Control of a BlueROV2 Underwater Robot](https://www.mdpi.com/2077-1312/10/12/1898)
