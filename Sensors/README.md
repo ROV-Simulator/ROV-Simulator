@@ -7,7 +7,7 @@ This folder adds Simulink models of the four sensors most commonly used for unde
 | Doppler velocity log (DVL) | Water Linked A50 | per-beam Doppler noise, scale-factor error, bottom detection over terrain, beam loss and loss of bottom lock, altitude-dependent ping rate, measured dropout patterns |
 | Ultra-short baseline (USBL) | Cerulean ROVL MK V | noise on time of flight, bearing and elevation (range-dependent, anisotropic position error), travel-time latency, fixed update period, maximum range |
 | Depth sensor | Blue Robotics Bar30 | pressure noise, including the increase with thrust |
-| IMU with AHRS | SYD Dynamics TM200 | accelerometer and gyroscope white noise, residual biases, thruster vibration, AHRS roll/pitch and integrated heading |
+| IMU | SYD Dynamics TM200 | accelerometer and gyroscope white noise, residual biases, thruster vibration, AHRS roll/pitch and integrated heading |
 
 Noise is injected into the raw quantities each sensor measures (travel times, arrival angles, Doppler shifts, pressure), so error structures such as the anisotropic USBL error and partial DVL beam loss follow from the measurement principle. All parameters marked as measured were identified on a BlueROV2 and validated against independent pool recordings.
 
